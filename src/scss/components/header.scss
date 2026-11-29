@@ -106,8 +106,13 @@
         position: absolute;
         top: calc(100%);
         background-color: #fff;
-        padding: 25px;
+        padding: 25px 20px;
         width: 200px;
+        &>li {
+          &:not(:last-child){
+            margin-bottom: 8px;
+          }
+        }
 
         a {
           color: var(--main-color);

@@ -12,17 +12,22 @@
   column-gap: 12px;
   -ms-flex-wrap: wrap;
   flex-wrap: wrap;
-  @media(max-width: 1199px){
+
+  @media(max-width: 1199px) {
     font-size: 10px;
   }
 
-  span:has(a) {
+  span {
     text-decoration: underline;
     text-decoration-skip-ink: none;
     text-decoration-style: dotted;
   }
 
-  .sep {
+  span:has(a) {
+    text-decoration: none;
+  }
+
+  .aioseo-breadcrumb-separator {
     text-decoration: none;
     text-decoration-style: unset;
     text-decoration-color: transparent;
@@ -31,31 +36,36 @@
 
 .aioseo-breadcrumbs a {
   color: var(--brand-400);
-
+  text-decoration: none;
 }
 
 .aioseo-breadcrumbs a:hover {
   color: #000;
 }
+
 .breadcrumbs-intro {
   a {
     color: var(--text-primary);
+
     &:hover {
       color: var(--brand-600);
     }
   }
 }
+
 .intro--reviews {
   .aioseo-breadcrumbs {
     color: var(--brand-400);
+
     a:hover {
       color: var(--brand-600);
     }
   }
 }
+
 .intro--about {
   .aioseo-breadcrumbs {
-    
+
     a:hover {
       color: var(--brand-600);
     }

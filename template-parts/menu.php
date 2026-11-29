@@ -39,7 +39,7 @@
               ?>
                 <button class="wp-tabs__btn <?= $parent_active; ?>" data-index="<?= $count_parent; ?>">
                   <div><?php echo $post->post_title; ?></div>
-                  <a class="arrow-btn" href="<?php echo $post->guid; ?>">
+                  <a class="arrow-btn" href="<?php echo esc_url( get_permalink( $post->ID ) ); ?>">
                     <svg>
                       <use xlink:href="<?= get_template_directory_uri() . '/assets/img/icons/icons.svg#arrow-link' ?>"></use>
                     </svg>
@@ -65,7 +65,7 @@
                           setup_postdata($inner_post);
                         ?>
                           <li>
-                            <a href="<?php echo $inner_post->guid; ?>"><?php echo $inner_post->post_title; ?></a>
+                            <a href="<?php echo esc_url( get_permalink( $inner_post->ID ) ); ?>"><?php echo $inner_post->post_title; ?></a>
                           </li>
                         <?php
                         }
@@ -128,7 +128,7 @@
                           setup_postdata($inner_post);
                         ?>
                           <li>
-                            <a href="<?php echo $inner_post->guid; ?>"><?php echo $inner_post->post_title; ?></a>
+                            <a href="<?php echo esc_url(get_permalink($inner_post->ID)); ?>"><?php echo $inner_post->post_title; ?></a>
                           </li>
                         <?php
                         }

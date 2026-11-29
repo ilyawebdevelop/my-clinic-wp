@@ -1,4 +1,7 @@
 .cert {
+  @media(max-width: 991px) {
+    overflow: hidden;
+  }
 
   .sliderNav {
     position: absolute;
@@ -12,6 +15,9 @@
   .h2 {
     font-size: 52px;
     line-height: 115%;
+    @media(max-width: 991px){
+      font-size: 28px;
+    }
   }
 
   &Slide {
@@ -35,6 +41,10 @@
     object-fit: cover;
     position: relative;
     z-index: 2;
+
+    @media(max-width: 575px) {
+      height: 60vw;
+    }
   }
 }
 
@@ -43,18 +53,37 @@
   font-size: 40px;
   line-height: 110%;
   margin-bottom: 34px;
+
+  @media(max-width: 1199px) {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
 }
 
 .certSliderContent {
   width: 475px;
   height: 100%;
   padding-bottom: 96px;
+
+  @media(max-width: 1199px) {
+    width: 100%;
+  }
+
+  @media(max-width: 575px) {
+    width: 100%;
+    padding-bottom: 70px;
+  }
 }
 
 .certSliderContentSlide {
   border-left: 1px solid var(--border-default);
   padding-left: 70px;
   height: fit-content;
+
+  @media(max-width: 1199px) {
+    border-left: none;
+    padding-left: 0;
+  }
 
   .h2 {
     font-size: 46px;
@@ -80,6 +109,10 @@
 
   /* Тень для задней карточки */
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+
+  @media(max-width: 575px) {
+    transform: translate(8px, -50%);
+  }
 }
 
 .certSlider .swiper-slide::before {

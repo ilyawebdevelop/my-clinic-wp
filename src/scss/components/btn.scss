@@ -53,10 +53,25 @@
       padding-left: 24px;
     }
   }
+  &.pl-sm-24 {
+    @media(max-width: 575px){
+      padding-left: 24px;
+    }
+  }
 
   &.pl-lg-24 {
     @media(max-width: 991px) {
       padding-left: 24px;
+    }
+  }
+  &.pr-sm-8 {
+    @media(max-width: 575px){
+      padding-right: 8px;
+    }
+  }
+  &.radius-sm-4 {
+    @media(max-width: 575px){
+      border-radius: 4px;
     }
   }
 
@@ -387,10 +402,23 @@
     @media(max-width: 575px) {
       height: 65px;
     }
+
+    &.h-xl-40 {
+      @media(max-width: 1199px) {
+        height: 40px;
+      }
+    }
   }
 
   &.fz-20 {
     font-size: 20px;
+  }
+
+  &.fz-xl-10 {
+    @media(max-width: 1199px) {
+      font-size: 10px;
+      line-height: normal;
+    }
   }
 
   &.fz-lg-14 {
@@ -439,9 +467,31 @@
     justify-content: center;
     flex-shrink: 0;
 
+    @media(max-width: 575px) {
+      width: 22px;
+      height: 22px;
+    }
+    &.w-xl-22 {
+      @media(max-width: 1199px){
+        width: 22px;
+        height: 22px;
+      }
+      svg {
+        @media(max-width: 1199px){
+          width: 8px;
+          height: 5px;
+        }
+      }
+    }
+
     svg {
       width: 15px;
       height: 10px;
+
+      @media(max-width: 575px) {
+        width: 8px;
+        height: 5px;
+      }
     }
   }
 
@@ -704,7 +754,8 @@
   &.w-104 {
     width: 104px;
     height: 104px;
-    @media(max-width: 991px){
+
+    @media(max-width: 991px) {
       width: 88px;
       height: 88px;
     }
@@ -712,7 +763,8 @@
     svg {
       width: 52px;
       height: 52px;
-      @media(max-width: 991px){
+
+      @media(max-width: 991px) {
         font-size: 42px;
         height: 42px;
       }
@@ -911,7 +963,8 @@
   background-color: rgba(220, 228, 235, 0.23);
   position: relative;
   transition: background-color .2s linear;
-  @media(max-width: 1199px){
+
+  @media(max-width: 1199px) {
     width: 70px;
     height: 70px;
   }
@@ -928,7 +981,8 @@
     margin: auto;
     background-color: #f5f7f9;
     border-radius: 50%;
-    @media(max-width: 1199px){
+
+    @media(max-width: 1199px) {
       width: 53px;
       height: 53px;
     }
@@ -941,7 +995,8 @@
     position: relative;
     z-index: 1;
     left: 5px;
-    @media(max-width: 1199px){
+
+    @media(max-width: 1199px) {
       width: 13px;
       height: 20px;
       left: 2px;
@@ -967,7 +1022,8 @@
   border-bottom: 1px solid var(--border-strong);
   padding-bottom: 2px;
   transition: border-color .2s linear;
-  @media(max-width: 991px){
+
+  @media(max-width: 991px) {
     font-size: 13px;
   }
 

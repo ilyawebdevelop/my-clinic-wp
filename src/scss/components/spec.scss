@@ -4,12 +4,18 @@
   object-fit: cover;
   border-radius: 210px 0 0 0;
   min-height: 100%;
+  @media(max-width: 1400px){
+    height: 500px;
+  }
 }
 
 .specGrid {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   gap: 24px;
+  @media(max-width: 575px){
+    gap: 4px;
+  }
 }
 
 .specItem {
@@ -21,6 +27,18 @@
   flex-direction: column;
   justify-content: space-between;
   border-radius: 4px;
+  @media(max-width: 575px){
+    grid-column: 12 span;
+    flex-direction: row;
+    min-height: unset;
+    justify-content: flex-start;
+    column-gap: 15px;
+    align-items: center;
+    padding-top: 11px;
+    padding-right: 11px;
+    padding-bottom: 11px;
+    padding-left: 16px;
+  }
 
   &:hover {
     .round-btn.border-strong {
@@ -35,9 +53,22 @@
     text-transform: uppercase;
     color: #90a8bf;
     font-family: var(--second-family);
+    @media(max-width: 575px){
+      margin-bottom: 0;
+      font-size: 20px;
+    }
   }
 
   h4 {
     max-width: 250px;
+    @media(max-width: 575px){
+      font-size: 14px;
+      line-height: 130%;
+    }
+  }
+  .round-btn{ 
+    @media(max-width: 575px){
+      margin-left: auto;
+    }
   }
 }

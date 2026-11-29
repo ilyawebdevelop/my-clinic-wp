@@ -30,6 +30,91 @@
   }
 }
 
+.doctorGrid {
+  .doctor-card {
+    height: 100%;
+    &.pl-20 {
+      @media(max-width: 575px){
+        padding-left: 12px;
+      }
+    }
+
+    &__name {
+      @media(max-width: 1199px) {
+        font-size: 20px;
+        line-height: normal;
+      }
+
+      @media(max-width: 991px) {
+        font-size: 16px;
+      }
+    }
+
+    .doctor-card__info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .doctor-card__specialty {
+      @media(max-width: 991px) {
+        font-size: 10px;
+        line-height: normal;
+      }
+    }
+
+    .doctor-card__experience {
+      @media(max-width: 991px) {
+        font-size: 12px;
+        line-height: normal;
+        column-gap: 5px;
+      }
+
+      .sep {
+        @media(max-width: 575px) {
+          width: 12px;
+        }
+      }
+    }
+
+    .doctor-card__photo {
+      @media(max-width: 575px) {
+        margin-bottom: 15px;
+      }
+      &::before {
+        @media(max-width: 575px){
+          top: 5px;
+          left: 5px;
+        }
+      }
+      &::after {
+        @media(max-width: 575px){
+          right: 5px;
+        }
+      }
+    }
+
+    .doctor-card__photo .bg {
+      @media(max-width: 575px) {
+        border-radius: 56px 0 0 0;
+
+      }
+    }
+
+    .doctor-card__photo img {
+      @media(max-width: 575px) {
+        height: 48vw;
+      }
+    }
+
+    .vertical-badge {
+      @media(max-width: 991px) {
+        display: none;
+      }
+    }
+  }
+}
+
 .doctor-card {
   display: flex;
   column-gap: 8px;

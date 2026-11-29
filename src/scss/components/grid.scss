@@ -29,6 +29,7 @@
 .col-6 {
   grid-column: 6 span;
 }
+
 .col-4 {
   grid-column: 4 span;
 }
@@ -490,6 +491,22 @@
   align-items: end !important;
 }
 
+/* 📟 Вертикаль от 576px */
+@media (min-width: 576px) {
+  .align-sm-start {
+    align-items: start !important;
+  }
+
+  .align-sm-center {
+    align-items: center !important;
+  }
+
+  .align-sm-end {
+    align-items: end !important;
+  }
+}
+
+
 /* 📟 Вертикаль от 768px */
 @media (min-width: 768px) {
   .align-md-start {
@@ -561,6 +578,10 @@
 
   .d-sm-flex {
     display: flex !important;
+  }
+
+  .d-sm-inline {
+    display: inline !important;
   }
 }
 
@@ -689,6 +710,12 @@
 
 .mt-40 {
   margin-top: 40px !important;
+
+  &.mt-lg-20 {
+    @media(max-width: 991px) {
+      margin-top: 20px !important;
+    }
+  }
 }
 
 .m-5 {
@@ -712,6 +739,12 @@
 
 .mt-20 {
   margin-top: 20px !important;
+
+  &.mt-lg-10 {
+    @media(max-width: 991px) {
+      margin-top: 10px !important;
+    }
+  }
 }
 
 .mt-3 {
@@ -722,9 +755,6 @@
   margin-top: 32px !important;
 }
 
-.mt-40 {
-  margin-top: 40px;
-}
 
 .mt-5 {
   margin-top: 48px !important;
@@ -732,8 +762,9 @@
 
 .mt-65 {
   margin-top: 65px;
+
   &.mt-xl-16 {
-    @media(max-width: 1199px){
+    @media(max-width: 1199px) {
       margin-top: 16px;
     }
   }
@@ -883,11 +914,13 @@
     margin-left: auto;
   }
 }
+
 .ml-lg-auto {
-  @media(max-width: 991px){
+  @media(max-width: 991px) {
     margin-left: auto;
   }
 }
+
 .mr-xxl-auto {
   @media(max-width: 1400px) {
     margin-right: auto;
@@ -1333,8 +1366,9 @@
 /* 💻 Десктопы — от 1024px (lg) */
 @media (min-width: 1024px) {
   .gap-lg-0 {
-    gap: 0px!important;
+    gap: 0px !important;
   }
+
   .gap-lg-3 {
     gap: 16px !important;
   }
@@ -1377,11 +1411,13 @@
     gap: 8px !important;
   }
 }
-@media(min-width: 1400px){
+
+@media(min-width: 1400px) {
   .gap-xxl-6 {
-    gap: 48px!important;
+    gap: 48px !important;
   }
 }
+
 .pt-4 {
   padding-top: 24px;
 }
@@ -1424,6 +1460,17 @@
 .py-50 {
   padding-top: 50px;
   padding-bottom: 50px;
+
+  &.pb-lg-20 {
+    @media(max-width: 991px) {
+      padding-bottom: 20px;
+    }
+  }
+  &.pb-lg-16 {
+    @media(max-width: 991px){
+      padding-bottom: 16px;
+    }
+  }
 }
 
 .p-50 {
@@ -1460,6 +1507,18 @@
 
 .pr-50 {
   padding-right: 50px;
+}
+
+.pr-lg-20 {
+  @media(max-width: 991px) {
+    padding-right: 20px;
+  }
+}
+
+.pr-xl-0 {
+  @media(max-width: 1199px) {
+    padding-right: 0;
+  }
 }
 
 .pl-40 {

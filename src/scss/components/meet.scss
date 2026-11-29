@@ -4,5 +4,15 @@
     height: 730px;
     object-fit: cover;
     border-radius: 210px 0 0 0;
+    @media(max-width: 1400px){
+      height: 600px;
+    }
+    @media(max-width: 767px){
+      height: 500px;
+      border-radius: 82px 0 0 0;
+    }
+    @media(max-width: 575px){
+     height: 320px; 
+    }
   }
 }
