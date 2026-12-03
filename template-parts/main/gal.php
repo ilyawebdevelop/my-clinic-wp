@@ -1,6 +1,6 @@
 <?php
-$main_gal_title = carbon_get_the_post_meta('main_gal_title');
-$main_gal_descr = carbon_get_the_post_meta('main_gal_descr');
+$main_gal_title = carbon_get_post_meta(11, 'main_gal_title');
+$main_gal_descr = carbon_get_post_meta(11, 'main_gal_descr');
 $gal_repeat = carbon_get_theme_option('gal_slider_tabs');
 ?>
 <section class="gal sect border-b-gray pb-0 swiperW">

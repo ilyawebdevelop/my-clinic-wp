@@ -1,9 +1,9 @@
 <?php
-$main_care_title = carbon_get_the_post_meta('main_care_title');
-$main_care_descr = carbon_get_the_post_meta('main_care_descr');
-$main_care_image = carbon_get_the_post_meta('main_care_image');
-$main_care_image_descr = carbon_get_the_post_meta('main_care_image_descr');
-$main_care_adv_list = carbon_get_the_post_meta('main_care_adv_list');
+$main_care_title = carbon_get_post_meta(11, 'main_care_title');
+$main_care_descr = carbon_get_post_meta(11, 'main_care_descr');
+$main_care_image = carbon_get_post_meta(11, 'main_care_image');
+$main_care_image_descr = carbon_get_post_meta(11, 'main_care_image_descr');
+$main_care_adv_list = carbon_get_post_meta(11, 'main_care_adv_list');
 ?>
 <section class="care sect border-b-gray swiperW">
   <div class="container">

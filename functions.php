@@ -245,3 +245,71 @@ require get_template_directory() . '/inc/customizer.php';
 if (defined('JETPACK__VERSION')) {
 	require get_template_directory() . '/inc/jetpack.php';
 }
+
+
+
+add_action('wp_ajax_universal_load_more', 'universal_load_more_callback');
+add_action('wp_ajax_nopriv_universal_load_more', 'universal_load_more_callback');
+
+function universal_load_more_callback()
+{
+	$args = json_decode(stripslashes($_POST['args']), true);
+	$paged = intval($_POST['paged']);
+	$offset = intval($_POST['offset']);
+	$template = sanitize_text_field($_POST['template']);
+
+	$args['paged'] = $paged;
+	$query = new WP_Query($args);
+
+	if ($query->have_posts()) {
+		$count_post = $offset;
+
+		while ($query->have_posts()) {
+			$query->the_post();
+			$count_post++;
+
+			// --- ПОЛУЧЕНИЕ КАТЕГОРИИ (Универсальное) ---
+			// Пытаемся получить категорию stocks_cat, если пусто - articles_cat
+			$post_terms = get_the_terms(get_the_ID(), 'stocks_cat');
+			if (empty($post_terms) || is_wp_error($post_terms)) {
+				$post_terms = get_the_terms(get_the_ID(), 'articles_cat');
+			}
+			$category = (!empty($post_terms) && !is_wp_error($post_terms)) ? $post_terms[0] : null;
+			$template_args = ['cat_name' => $category ? $category->name : ''];
+
+
+			// --- ЛОГИКА ВЫВОДА В ЗАВИСИМОСТИ ОТ ШАБЛОНА ---
+			if ($template === 'stocks') {
+
+				// Логика для стоков (3 разных карточки)
+				if ($count_post == 1) {
+					echo '<div class="col-xl-8">';
+					get_template_part('template-parts/stocks/card-lg', null, $template_args);
+					echo '</div>';
+				} elseif ($count_post == 2) {
+					echo '<div class="col-xl-4">';
+					get_template_part('template-parts/stocks/card-vert', null, $template_args);
+					echo '</div>';
+				} else {
+					echo '<div class="col-xl-6">';
+					get_template_part('template-parts/stocks/card-hor', null, $template_args);
+					echo '</div>';
+				}
+			} elseif ($template === 'articles') {
+
+				// Логика для статей (одна и та же карточка для всех)
+				// Оборачиваем в col-lg-6, чтобы они стояли по две в ряд
+				echo '<div class="col-lg-6">';
+				get_template_part('template-parts/articles/article-card', null, $template_args);
+				echo '</div>';
+			} else {
+				// Если шаблон не передан (на всякий случай)
+				echo '<div class="col-lg-6">';
+				get_template_part('template-parts/articles/article-card', null, $template_args);
+				echo '</div>';
+			}
+		}
+		wp_reset_postdata();
+	}
+	wp_die();
+}

@@ -95,6 +95,9 @@
 
     &.pb-40 {
       padding-bottom: 40px;
+      @media(max-width: 575px){
+        padding-bottom: 20px;
+      }
     }
 
     &Img {
@@ -127,6 +130,12 @@
 
       &.h-650 {
         height: 650px;
+        @media(max-width: 767px){
+          height: 500px;
+        }
+        @media(max-width: 575px){
+          height: 270px;
+        }
       }
 
       &W {

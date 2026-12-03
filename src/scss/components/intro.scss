@@ -199,25 +199,55 @@
   }
 
   &--reviews {
+    @media(max-width: 991px){
+      padding-bottom: 25px;
+    }
     .introLogoR {
-      width: 55px;
-      top: -60px;
+      width: 65px;
+      top: -90px;
+
+      @media(max-width: 1710px) {
+        top: -58px;
+        transform: none;
+      }
+      @media(max-width: 1400px){
+        display: none;
+      }
+    }
+    .h1 {
+      @media(max-width: 767px){
+        font-size: 28px;
+        line-height: 28px;
+      }
     }
 
     .content {
       p {
         margin-bottom: 30px;
+        @media(max-width: 991px){
+          line-height: 20px;
+        }
       }
     }
-
+    .introR {
+      @media(max-width: 991px){
+        width: 100%;
+      }
+    }
     .introL {
       max-width: 670px;
       padding-top: 60px;
+      @media(max-width: 1199px){
+        padding-top: 0;
+      }
     }
 
     .introGrid {
-      align-items: flex-end;
+      align-items: flex-start;
       column-gap: 50px;
+      @media(max-width: 1199px){
+        flex-direction: column;
+      }
     }
 
     .introImage {
@@ -225,6 +255,13 @@
       width: 555px;
       height: 655px;
       border-radius: 394px 394px 0 0;
+      @media(max-width: 991px){
+        width: 100%;
+        height: 500px;
+      }
+      @media(max-width: 575px){
+        height: 340px;
+      }
 
       img {
         min-width: 770px;
@@ -234,6 +271,13 @@
         object-fit: contain;
         object-position: bottom;
         z-index: 2;
+        @media(max-width:991px){
+          left: 0;
+          right: 0;
+          margin: auto;
+          min-width: unset;
+          width: 100%;
+        }
       }
     }
   }
@@ -354,22 +398,67 @@
     font-size: 16px;
   }
 }
+
 .intro-doctors {
   &.border-b-gray {
-    @media(max-width: 991px){
+    @media(max-width: 991px) {
       border-bottom: none;
     }
   }
+
+  .intro-doctors-btn-wrap {
+    @media(max-width: 1400px) {
+      flex-direction: column;
+    }
+
+    @media(max-width: 991px) {
+      row-gap: 20px;
+    }
+
+    @media(max-width: 575px) {
+      row-gap: 12px;
+    }
+
+    .button {
+      @media(max-width: 991px) {
+        height: 62px;
+      }
+    }
+
+    .button.pl-42 {
+      @media(max-width: 1400px) {
+        padding-left: 15px;
+      }
+    }
+
+    .main-btn {
+      @media(max-width: 575px) {
+        flex-direction: row-reverse;
+        padding-right: 14px;
+      }
+    }
+  }
+
+  &-content {
+    padding-bottom: 60px;
+
+    @media(max-width: 991px) {
+      padding-top: 15px;
+    }
+  }
 }
+
 .intro-doctors .introL {
-  @media(max-width: 991px){
+  @media(max-width: 991px) {
     padding-bottom: 0;
   }
+
   .h3 {
     max-width: 430px;
     margin-top: 30px;
     line-height: 100%;
-    @media(max-width: 991px){
+
+    @media(max-width: 991px) {
       margin-top: 20px;
     }
   }
@@ -389,6 +478,22 @@
   &.h-580 {
     img {
       height: 580px;
+
+      @media(max-width: 1400px) {
+        height: 450px;
+      }
+
+      @media(max-width: 991px) {
+        height: 400px;
+      }
+
+      @media(max-width: 767px) {
+        height: 350px;
+      }
+
+      @media(max-width: 575px) {
+        height: 290px;
+      }
     }
   }
 
@@ -401,7 +506,8 @@
     top: 10px;
     position: absolute;
     border-radius: 180px 0 0 0;
-    @media(max-width: 575px){
+
+    @media(max-width: 575px) {
       left: 4px;
       top: 4px;
     }
@@ -488,7 +594,8 @@
 
 .introImageBlock {
   padding-bottom: 55px;
-  @media(max-width: 991px){
+
+  @media(max-width: 991px) {
     padding-bottom: 0;
   }
 
@@ -510,6 +617,11 @@
     height: 125px;
     object-fit: cover;
     border-radius: 50%;
+
+    @media(max-width: 991px) {
+      width: 62px;
+      height: 62px;
+    }
   }
 }
 
@@ -530,6 +642,10 @@
     position: absolute;
     right: -141px;
     top: -100px;
+
+    @media(max-width: 1770px) {
+      display: none;
+    }
   }
 }
 
@@ -538,12 +654,29 @@
   height: 520px;
   object-fit: cover;
   border-radius: 80px 0 0 0;
+
+  @media(max-width: 767px) {
+    height: 420px;
+  }
+
+  @media(max-width: 575px) {
+    height: 55vw;
+    border-radius: 30px 0 0 0;
+  }
 }
 
 .introAboutImageR {
   width: 100%;
   height: 520px;
   object-fit: cover;
+
+  @media(max-width: 767px) {
+    height: 420px;
+  }
+
+  @media(max-width: 575px) {
+    height: 55vw;
+  }
 }
 
 .introAboutDescr {
@@ -552,6 +685,14 @@
   line-height: 124%;
   color: #fff;
   margin-bottom: 30px;
+
+  @media(max-width: 1400px) {
+    font-size: 24px;
+  }
+
+  @media(max-width: 991px) {
+    margin-bottom: 20px;
+  }
 }
 
 .introAboutDescrSec {
@@ -562,11 +703,29 @@
 
 .introAboutR {
   padding-left: 50px;
+
+  @media(max-width: 1199px) {
+    padding-left: 30px;
+  }
+
+  @media(max-width: 991px) {
+    padding-left: 0;
+    margin-top: 20px;
+  }
 }
 
 .introAboutL {
   padding-right: 50px;
   border-right: 1px solid rgba($color: #90a8bf, $alpha: .32);
+
+  @media(max-width: 1199px) {
+    padding-right: 30px;
+  }
+
+  @media(max-width: 991px) {
+    padding-right: 0;
+    border-right: none;
+  }
 }
 
 .intro-doctor-adv {
@@ -575,7 +734,13 @@
     column-gap: 45px;
     grid-template-columns: 1fr 1.5fr 1fr;
     justify-content: space-between;
-    @media(max-width: 575px){
+
+    @media(max-width: 1400px) {
+      column-gap: 20px;
+      row-gap: 20px;
+    }
+
+    @media(max-width: 575px) {
       column-gap: 0;
       display: flex;
     }
@@ -594,7 +759,12 @@
           height: 100%;
           background-color: #adbed0;
           margin-left: 60px;
-          @media(max-width: 575px){
+
+          @media(max-width: 1400px) {
+            margin-left: 25px;
+          }
+
+          @media(max-width: 575px) {
             margin-left: 15px;
             margin-right: 15px;
           }
@@ -609,12 +779,20 @@
   width: fit-content;
   height: 670px;
   width: 100%;
+
+  @media(max-width: 575px) {
+    height: 100vw;
+  }
 }
 
 .intro-doctor-left {
   display: grid;
   grid-template-columns: 215px auto;
   position: relative;
+
+  @media(max-width: 575px) {
+    grid-template-columns: 120px auto;
+  }
 }
 
 .intro-doctor-image {
@@ -625,6 +803,18 @@
   max-width: 590px;
   width: 100%;
   object-fit: contain;
+  object-position: bottom;
+
+  @media(max-width: 1400px) {
+    max-width: 400px;
+  }
+
+  @media(max-width: 991px) {
+    margin-left: auto;
+    margin-right: auto;
+    left: 0;
+    right: 0;
+  }
 }
 
 .intro-doctor-image-text {
@@ -637,6 +827,17 @@
   justify-content: space-between;
   padding-bottom: 48px;
   row-gap: 40px;
+
+  @media(max-width: 767px) {
+    border-radius: 82px 0 0 0;
+  }
+
+  @media(max-width: 575px) {
+    padding-top: 56px;
+    padding-left: 25px;
+    padding-right: 10px;
+    padding-bottom: 25px;
+  }
 
   .line {
     width: 1px;
@@ -1031,5 +1232,22 @@
 .intro-service {
   &:not(:has(.intro-service-stat)) .intro-service-cat {
     margin-bottom: 20px;
+  }
+}
+
+.intro-stock-sect {
+  .stocksCardPrice {
+    @media(max-width: 991px) {
+      font-size: 44px;
+    }
+  }
+
+  .stocksCardPrice+img {
+    @media(max-width: 991px) {
+      width: 23px;
+      position: relative;
+      bottom: 2px;
+    }
+
   }
 }

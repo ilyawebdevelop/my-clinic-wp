@@ -35,7 +35,8 @@
       padding-bottom: 30px;
       padding-left: 40px;
     }
-    @media(max-width: 991px){
+
+    @media(max-width: 991px) {
       align-items: center;
       column-gap: 20px;
     }
@@ -80,7 +81,8 @@
         line-height: 100px;
         right: 20px;
       }
-      @media(max-width: 991px){
+
+      @media(max-width: 991px) {
         font-size: 85px;
         line-height: 85px;
       }
@@ -109,7 +111,8 @@
       max-width: 315px;
       position: relative;
       z-index: 1;
-      @media(max-width: 991px){
+
+      @media(max-width: 991px) {
         font-size: 16px;
         margin-bottom: 0;
       }
@@ -131,7 +134,8 @@
       background-color: var(--brand-600);
       padding-top: 40px;
       padding-bottom: 40px;
-      @media(max-width: 991px){
+
+      @media(max-width: 991px) {
         padding-bottom: 25px;
         padding-top: 25px;
       }
@@ -140,7 +144,8 @@
         color: var(--brand-500);
         top: 50px;
         transform: none;
-        @media(max-width: 991px){
+
+        @media(max-width: 991px) {
           top: 25px;
         }
       }
@@ -149,7 +154,8 @@
         font-size: 32px;
         line-height: normal;
         text-transform: uppercase;
-        @media(max-width: 991px){
+
+        @media(max-width: 991px) {
           font-size: 21px;
         }
       }
@@ -168,7 +174,8 @@
 
         &:not(:last-child) {
           margin-bottom: 10px;
-          @media(max-width: 991px){
+
+          @media(max-width: 991px) {
             margin-bottom: 5px;
           }
         }
@@ -179,7 +186,8 @@
           font-size: 36px;
           line-height: normal;
           color: var(--brand-500);
-          @media(max-width: 991px){
+
+          @media(max-width: 991px) {
             font-size: 24px;
           }
         }
@@ -259,17 +267,46 @@
 .introAboutDescrSecBord {
   border-bottom: 1px solid rgba($color: #90a8bf, $alpha: .32);
 }
-
+.comfort {
+  overflow: hidden;
+  .dirVideoVork {
+    @media(max-width: 575px){
+      row-gap: 0!important;
+    }
+  }
+}
 .comfortList {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
+.comfortSlider {
+  @media(max-width: 767px) {
+    overflow: visible;
+    padding-right: 68px;
+  }
+
+  .swiper-wrapper {
+    @media(min-width: 768px) {
+      flex-direction: column;
+      row-gap: 60px;
+    }
+
+    @media(max-width: 991px) {
+      row-gap: 30px;
+    }
+  }
+}
+
 .comfortItem {
   display: flex;
   align-items: center;
   column-gap: 30px;
+  @media(max-width: 767px){
+    align-items: flex-start;
+    column-gap: 16px;
+  }
 
   &:not(:last-child) {
     margin-bottom: 60px;
@@ -278,6 +315,10 @@
 
 .comfortItemDescr {
   line-height: 150%;
+  @media(max-width: 767px){
+   font-size: 14px; 
+   line-height: 143%;
+  }
 }
 
 .comfortItemIcon {
@@ -306,4 +347,12 @@
 .comfort .rateItem h3 {
   position: relative;
   bottom: 14px;
+
+  @media(max-width: 1400px) {
+    bottom: 6px;
+  }
+
+  @media(max-width: 767px) {
+    bottom: 2px;
+  }
 }

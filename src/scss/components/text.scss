@@ -9,11 +9,13 @@
 .fw-bold {
   font-weight: 700;
 }
+
 .fw-lg-regular {
-  @media(max-width: 991px){
+  @media(max-width: 991px) {
     font-weight: 400;
   }
 }
+
 .content {
   &>p {
     margin-bottom: 10px;
@@ -75,8 +77,9 @@
 
 .text-nowrap {
   white-space: nowrap;
+
   &.text-sm-wrap {
-    @media(max-width: 575px){
+    @media(max-width: 575px) {
       white-space: unset;
     }
   }
@@ -94,6 +97,12 @@
   @media(max-width: 991px) {
     font-size: 14px;
     line-height: 130%;
+  }
+  &.fz-sm-10 {
+    @media(max-width: 575px){
+      font-size: 10px;
+      line-height: 150%;
+    }
   }
 }
 
@@ -178,18 +187,21 @@
     line-height: 140%;
   }
 }
+
 .fz-lg-16 {
-  @media(max-width: 991px){
+  @media(max-width: 991px) {
     font-size: 16px;
     line-height: normal;
   }
 }
+
 .fz-lg-18 {
-  @media(max-width: 991px){
+  @media(max-width: 991px) {
     font-size: 18px;
     line-height: normal;
   }
 }
+
 .fz-lg-12 {
   @media(max-width: 991px) {
     font-size: 12px;
@@ -222,14 +234,22 @@
     font-size: 20px;
   }
 }
+
 .fz-lg-20 {
-  @media(max-width: 991px){
+  @media(max-width: 991px) {
     font-size: 20px;
     line-height: normal;
   }
 }
+
 .fz-lg-24 {
   @media(max-width: 991px) {
+    font-size: 24px;
+  }
+}
+
+.fz-xl-24 {
+  @media(max-width: 1199px) {
     font-size: 24px;
   }
 }
@@ -240,18 +260,21 @@
     line-height: normal;
   }
 }
+
 .fz-xxl-16 {
-   @media(max-width: 1400px) {
+  @media(max-width: 1400px) {
     font-size: 16px;
   }
 }
+
 .fz-xxl-18 {
-  @media(max-width: 1400px){
+  @media(max-width: 1400px) {
     font-size: 18px;
   }
 }
+
 .fz-xxl-33 {
-  @media(max-width: 1400px){
+  @media(max-width: 1400px) {
     font-size: 33px;
   }
 }

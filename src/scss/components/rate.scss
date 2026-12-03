@@ -1,13 +1,15 @@
 .rate {
   &.border-b-gray {
-    @media(max-width: 991px){
+    @media(max-width: 991px) {
       border-bottom: none;
     }
   }
+
   .h2 {
     max-width: 1050px;
     margin-bottom: 65px;
-    @media(max-width: 991px){
+
+    @media(max-width: 991px) {
       margin-bottom: 35px;
     }
   }
@@ -395,5 +397,39 @@
     @media(max-width: 575px) {
       height: 220px;
     }
+  }
+}
+
+.comfort {
+  .rateItem:nth-child(2) {
+    @media(max-width: 767px) {
+      padding-left: 15px;
+    }
+  }
+
+  .rateItem:nth-child(3) {
+    @media(max-width: 767px) {
+      padding-right: 15px;
+    }
+  }
+
+  .rateItem:nth-child(1) {
+    @media(max-width: 767px) {
+      padding-right: 15px;
+    }
+  }
+
+  .rateItem:nth-child(4) {
+    @media(max-width: 767px) {
+      padding-left: 15px;
+    }
+  }
+}
+
+.rateSlider {
+  padding-right: 14px;
+  overflow: visible;
+  .rateItem:nth-child(1)::after {
+    display: none;
   }
 }

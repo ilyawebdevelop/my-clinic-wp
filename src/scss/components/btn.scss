@@ -53,8 +53,9 @@
       padding-left: 24px;
     }
   }
+
   &.pl-sm-24 {
-    @media(max-width: 575px){
+    @media(max-width: 575px) {
       padding-left: 24px;
     }
   }
@@ -64,13 +65,21 @@
       padding-left: 24px;
     }
   }
+
+  &.pr-lg-14 {
+    @media(max-width: 991px) {
+      padding-right: 14px;
+    }
+  }
+
   &.pr-sm-8 {
-    @media(max-width: 575px){
+    @media(max-width: 575px) {
       padding-right: 8px;
     }
   }
+
   &.radius-sm-4 {
-    @media(max-width: 575px){
+    @media(max-width: 575px) {
       border-radius: 4px;
     }
   }
@@ -471,13 +480,15 @@
       width: 22px;
       height: 22px;
     }
+
     &.w-xl-22 {
-      @media(max-width: 1199px){
+      @media(max-width: 1199px) {
         width: 22px;
         height: 22px;
       }
+
       svg {
-        @media(max-width: 1199px){
+        @media(max-width: 1199px) {
           width: 8px;
           height: 5px;
         }
@@ -533,6 +544,10 @@
     border-right: 1px solid #dce4eb;
     border-radius: 4px;
     background-color: #587493;
+    @media(max-width: 575px){
+      width: 32px;
+      height: 32px;
+    }
 
     svg {
       width: 24px;
@@ -744,10 +759,18 @@
   &.w-72 {
     width: 72px;
     height: 72px;
+    @media(max-width: 991px){
+      width: 52px;
+      height: 52px;
+    }
 
     svg {
       width: 27px;
       height: 16px;
+      @media(max-width: 991px){
+        width: 20px;
+        height: 10px;
+      }
     }
   }
 
@@ -1010,6 +1033,10 @@
   border-radius: 4px;
   padding: 18px;
   width: fit-content;
+
+  @media(max-width: 1199px) {
+    padding: 12px;
+  }
 }
 
 .js-show-more-text {
@@ -1064,10 +1091,10 @@
   padding-bottom: 35px;
   width: 86px;
   text-transform: uppercase;
-  z-index: 1;
+  z-index: 2;
 
-  @media(max-width: 1400px) {
-    width: 72px;
+  @media(max-width: 1500px) {
+    width: 65px;
   }
 
   @media(max-width: 1199px) {
@@ -1144,4 +1171,29 @@
     border-top: 1px solid #dce4eb;
     border-radius: 0 0 50px 0;
   }
+}
+.article-card-btn-wrap {
+  display: flex;
+  column-gap: 20px;
+  justify-content: space-between;
+  align-items: center;
+  @media(max-width: 991px){
+    margin-top: 15px;
+  }
+}
+.article-card-cat--lg {
+  @media(max-width: 991px){
+    display: none;
+  }
+}
+.article-card-cat--sm {
+  display: none;
+  @media(max-width: 991px){
+    display: block;
+    margin-bottom: 0!important;
+  }
+}
+.stocksCardBtn {
+  position: relative;
+  z-index: 2!important;
 }

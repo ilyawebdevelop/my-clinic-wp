@@ -39,7 +39,7 @@
         <div class="swiper-wrapper">
 
           <?php
-          if (!empty($related = carbon_get_the_post_meta('main_reviews'))) {
+          if (!empty($related = carbon_get_post_meta(11, 'main_reviews'))) {
             foreach ($related as $related_item) {
               if ($related_item['type'] == 'post') {
                 // получаем данные поста по его ID

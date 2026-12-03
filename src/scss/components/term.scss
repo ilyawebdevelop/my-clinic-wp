@@ -1,4 +1,9 @@
 .term {
+  @media(max-width: 575px){
+    border-bottom: none!important;
+    padding-bottom: 0!important;
+  }
+
   &L {
     padding-top: 0;
     padding-left: 9px;
@@ -10,6 +15,10 @@
     display: flex;
     flex-direction: column;
     height: 100%;
+    @media(max-width: 575px){
+      margin-left: -12px;
+      margin-right: -12px;
+    }
   }
 
   &Img {
@@ -18,6 +27,9 @@
     object-fit: cover;
     border-radius: 80px 0 0 0;
     min-height: 100%;
+    @media(max-width: 575px){
+      height: 250px;
+    }
   }
 
   &Price {
@@ -26,6 +38,21 @@
     line-height: 62px;
     letter-spacing: 0.18em;
     color: #587493;
+    white-space: nowrap;
+
+    @media(max-width: 1400px) {
+      font-size: 55px;
+      line-height: 55px;
+    }
+
+    @media(max-width: 1199px) {
+      font-size: 52px;
+      line-height: 52px;
+    }
+    @media(max-width: 575px){
+      font-size: 42px;
+      line-height: 45px;
+    }
 
     &Name {
       font-size: 20px;
@@ -36,6 +63,9 @@
       opacity: .5;
       position: relative;
       right: 10px;
+      @media(max-width: 1199px){
+        font-size: 16px;
+      }
     }
 
     &W {
@@ -45,6 +75,20 @@
       max-width: 470px;
       margin-right: auto;
       width: fit-content;
+      @media(max-width: 1199px){
+        padding-bottom: 25px;
+        padding-left: 25px;
+        padding-right: 25px;
+        padding-top: 25px;
+        margin-left: auto;
+        margin-right: unset;
+      }
+      @media(max-width: 575px){
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+      }
     }
   }
 }
@@ -55,15 +99,36 @@
   border-bottom: 1px solid var(--border-default);
   flex: 1;
   transition: background-color .2s linear;
-  &.active {
+
+  &:last-child {
     background-color: var(--brand-700);
-    .termItemCount{
+
+    .termItemCount {
       color: #9cb6cf;
       border-color: rgba($color: #9cb6cf, $alpha: .5);
     }
-    .termItemText{
+
+    .termItemText {
       color: #FCFDFF;
     }
+
+    .termItemTitle {
+      color: #fcfdff;
+    }
+  }
+
+  &.active {
+    background-color: var(--brand-700);
+
+    .termItemCount {
+      color: #9cb6cf;
+      border-color: rgba($color: #9cb6cf, $alpha: .5);
+    }
+
+    .termItemText {
+      color: #FCFDFF;
+    }
+
     .termItemTitle {
       color: #fcfdff;
     }
@@ -87,16 +152,34 @@
     align-items: center;
     justify-content: center;
     transition: color .2s linear;
+    @media(max-width: 1199px){
+      font-size: 66px;
+      min-width: 120px;
+    }
+    @media(max-width: 767px){
+      font-size: 52px;
+      line-height: normal;
+      min-width: 75px;
+    }
   }
 
   &Content {
     padding-left: 22px;
+    @media(max-width: 767px){
+      padding-left: 15px;
+    }
+    @media(max-width: 575px){
+      padding-right: 10px;
+    }
   }
 
   &Text {
     font-size: 18px;
     line-height: 150%;
     transition: color .2s linear;
+    @media(max-width: 1199px){
+      font-size: 14px;
+    }
   }
 
   &Title {
@@ -107,5 +190,10 @@
     color: #27384b;
     margin-bottom: 10px;
     transition: color .2s linear;
+
+    @media(max-width: 1199px) {
+      font-size: 24px;
+      line-height: 24px;
+    }
   }
 }

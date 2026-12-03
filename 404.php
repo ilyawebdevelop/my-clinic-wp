@@ -1,4 +1,5 @@
 <?php
+
 /**
  * The template for displaying 404 pages (not found)
  *
@@ -7,54 +8,48 @@
  * @package my-clinic
  */
 
-get_header();
+get_header('standart');
 ?>
 
-	<main id="primary" class="site-main">
+<section class="error-intro pt-40 sect">
+	<img class="error-btn-image error-btn-image--lg" src="<?php echo carbon_get_theme_option('error_image'); ?>" alt="image">
+	<img class="error-btn-image error-btn-image--sm" src="<?php echo carbon_get_theme_option('error_image_sm'); ?>" alt="image">
+	<div class="container">
+		<div class="breadcrumbs-intro">
+			<?php get_template_part('template-parts/breadcrumbs-inner'); ?>
+		</div>
 
-		<section class="error-404 not-found">
-			<header class="page-header">
-				<h1 class="page-title"><?php esc_html_e( 'Oops! That page can&rsquo;t be found.', 'my-clinic' ); ?></h1>
-			</header><!-- .page-header -->
+		<div class="error-intro-wrap">
+			<h1 class="h1 mb-2 mt-4 text-center">
+				<?php echo carbon_get_theme_option('error_title'); ?>
+			</h1>
+			<p class="text-center mb-4">
+				<?php echo carbon_get_theme_option('error_descr'); ?>
+			</p>
+			<div class="d-flex flex-column flex-md-row justify-center gap-1 gap-lg-4 align-items-center">
 
-			<div class="page-content">
-				<p><?php esc_html_e( 'It looks like nothing was found at this location. Maybe try one of the links below or a search?', 'my-clinic' ); ?></p>
+				<a href="/" class="button button--brand-700 h-74 pr-16 pl-42 fz-16 mx-md-auto w-100 w-sm-fit">
+					вернуться на главную
+					<div class="icon">
+						<svg>
+							<use xlink:href="<?= get_template_directory_uri() . '/assets/img/icons/icons.svg#arrow-link' ?>"></use>
+						</svg>
+					</div>
+				</a>
 
-					<?php
-					get_search_form();
+				<a href="/uslugi" class="button button--border-strong h-74 pr-16 pl-42 fz-16 bg--surface-page mx-md-auto w-100 w-sm-fit">
+					перейти к услугам
+					<div class="icon">
+						<svg>
+							<use xlink:href="<?= get_template_directory_uri() . '/assets/img/icons/icons.svg#arrow-link' ?>"></use>
+						</svg>
+					</div>
+				</a>
 
-					the_widget( 'WP_Widget_Recent_Posts' );
-					?>
-
-					<div class="widget widget_categories">
-						<h2 class="widget-title"><?php esc_html_e( 'Most Used Categories', 'my-clinic' ); ?></h2>
-						<ul>
-							<?php
-							wp_list_categories(
-								array(
-									'orderby'    => 'count',
-									'order'      => 'DESC',
-									'show_count' => 1,
-									'title_li'   => '',
-									'number'     => 10,
-								)
-							);
-							?>
-						</ul>
-					</div><!-- .widget -->
-
-					<?php
-					/* translators: %1$s: smiley */
-					$my_clinic_archive_content = '<p>' . sprintf( esc_html__( 'Try looking in the monthly archives. %1$s', 'my-clinic' ), convert_smilies( ':)' ) ) . '</p>';
-					the_widget( 'WP_Widget_Archives', 'dropdown=1', "after_title=</h2>$my_clinic_archive_content" );
-
-					the_widget( 'WP_Widget_Tag_Cloud' );
-					?>
-
-			</div><!-- .page-content -->
-		</section><!-- .error-404 -->
-
-	</main><!-- #main -->
+			</div>
+		</div>
+	</div>
+</section>
 
 <?php
 get_footer();

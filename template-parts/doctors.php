@@ -8,12 +8,12 @@
     <div class="grid-12 mb-3">
       <div class="col-lg-5">
         <h2 class="h2 h2--lg" style="max-width: 350px;">
-          <?php echo carbon_get_the_post_meta('main_doctors_title'); ?>
+          <?php echo carbon_get_post_meta(11, 'main_doctors_title'); ?>
         </h2>
       </div>
       <div class="col-lg-7">
         <div class="text-secondary ml-auto fz-lg-14" style="max-width: 745px;">
-          <?php echo carbon_get_the_post_meta('main_doctors_descr'); ?>
+          <?php echo carbon_get_post_meta(11, 'main_doctors_descr'); ?>
         </div>
       </div>
     </div>
@@ -21,7 +21,7 @@
       <div class="swiper-wrapper">
 
         <?php
-        if (!empty($related = carbon_get_the_post_meta('main_doctors'))) {
+        if (!empty($related = carbon_get_post_meta(11, 'main_doctors'))) {
           $count_total = count($related);
           $count_doctor = 0;
           foreach ($related as $related_item) {
