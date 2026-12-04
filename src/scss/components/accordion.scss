@@ -23,6 +23,10 @@
   &.accordion-item--white {
     padding-top: 30px;
     padding-bottom: 30px;
+    @media(max-width: 991px){
+      padding-bottom: 12px;
+      padding-top: 12px;
+    }
 
     .accordion-header {
       font-size: 40px;
@@ -33,6 +37,13 @@
       padding-right: 55px;
       align-items: flex-start;
       font-family: var(--second-family);
+      @media(max-width: 1199px){
+        font-size: 24px;
+        flex-direction: column;
+      }
+      @media(max-width: 991px){
+        position: relative;
+      }
     }
 
     &:has(.accordion-header.active) {
@@ -42,6 +53,11 @@
     .accordion-header::after {
       top: 29px;
       right: 0;
+      @media(max-width: 991px){
+        top: 0;
+        bottom: 0;
+        margin: auto;
+      }
     }
 
     .count {
@@ -52,6 +68,14 @@
       text-transform: unset;
       font-family: var(--font-family);
       margin-top: 12px;
+      @media(max-width: 1400px){
+        margin-top: 8px;
+      }
+      @media(max-width: 1199px){
+        margin-top: 0;
+        margin-bottom: 5px;
+        font-size: 14px;
+      }
     }
 
     .accordion-header.active {
@@ -69,6 +93,10 @@
       background-color: #fff;
       margin-top: 32px;
       padding: 50px;
+      @media(max-width: 991px){
+        margin-top: 20px;
+        padding: 24px;
+      }
     }
 
   }

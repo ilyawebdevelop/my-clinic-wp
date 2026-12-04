@@ -71,6 +71,11 @@
       padding-right: 14px;
     }
   }
+   &.pr-lg-16 {
+    @media(max-width: 991px) {
+      padding-right: 16px;
+    }
+  }
 
   &.pr-sm-8 {
     @media(max-width: 575px) {
@@ -444,6 +449,9 @@
 
   &.max-w-335 {
     max-width: 335px;
+    @media(max-width: 575px){
+      max-width: 100%;
+    }
   }
 
   &.w-sm-100 {

@@ -88,6 +88,10 @@
 .fileWrap {
   padding-bottom: 25px;
   border-bottom: 1px solid #DCE4EB;
+  @media(max-width: 991px){
+    border-bottom: none;
+    margin-top: 15px;
+  }
 
   label {
     cursor: pointer;
@@ -163,4 +167,7 @@
 .wpcf7 form .wpcf7-response-output {
   margin-left: 0;
   margin-right: 0;
+}
+.fileInput {
+  display: none;
 }

@@ -135,6 +135,12 @@ section {
 
 .border-r-default {
   border-right: 1px solid var(--border-default);
+
+  &.border-r-xl-none {
+    @media(max-width: 1199px) {
+      border-right: none;
+    }
+  }
 }
 
 .border-b-brand-050 {
@@ -602,12 +608,14 @@ h3,
   &.fz-xl-24 {
     @media(max-width: 1199px) {
       font-size: 24px;
+      line-height: normal;
     }
   }
 
   &.fz-xxl-24 {
     @media(max-width: 1400px) {
       font-size: 24px;
+      line-height: normal;
     }
   }
 }
@@ -1101,7 +1109,8 @@ h4,
 .page-template-page-articles,
 .tax-articles_cat,
 .page-template-page-stocks,
-.page-template-page-stock {
+.page-template-page-stock,
+.page-template-page-vac {
   .sect-name {
     display: none !important;
   }
@@ -1110,5 +1119,14 @@ h4,
 .sect-name-article {
   @media(max-width: 1720px) {
     display: none;
+  }
+}
+
+.pacientTableColL {
+  max-width: 330px;
+
+  @media(max-width: 1199px) {
+    max-width: 100%;
+    margin-bottom: 20px;
   }
 }

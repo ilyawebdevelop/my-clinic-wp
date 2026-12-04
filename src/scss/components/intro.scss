@@ -606,6 +606,10 @@
 
 .intro-vac-left {
   padding-right: 70px;
+  padding-bottom: 50px;
+  @media(max-width: 991px){
+    padding-right: 0;
+  }
 }
 
 .article-intro-person-image {
@@ -1249,5 +1253,16 @@
       bottom: 2px;
     }
 
+  }
+}
+.intro-vac-btn-wrap {
+  .button {
+    @media(max-width: 991px){
+      min-width: 345px;
+    }
+    @media(max-width: 575px){
+      width: 100%;
+      min-width: unset;
+    }
   }
 }

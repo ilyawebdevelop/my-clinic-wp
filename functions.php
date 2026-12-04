@@ -277,7 +277,6 @@ function universal_load_more_callback()
 			$category = (!empty($post_terms) && !is_wp_error($post_terms)) ? $post_terms[0] : null;
 			$template_args = ['cat_name' => $category ? $category->name : ''];
 
-
 			// --- ЛОГИКА ВЫВОДА В ЗАВИСИМОСТИ ОТ ШАБЛОНА ---
 			if ($template === 'stocks') {
 
@@ -302,6 +301,19 @@ function universal_load_more_callback()
 				echo '<div class="col-lg-6">';
 				get_template_part('template-parts/articles/article-card', null, $template_args);
 				echo '</div>';
+			} elseif ($template === 'reviews') {
+				$type_card = carbon_get_the_post_meta('reviews_type');
+?>
+				<div class="col-lg-6">
+					<?php
+					if ($type_card == 'text') {
+						get_template_part('template-parts/reviews/card');
+					} elseif ($type_card == 'video') {
+						get_template_part('template-parts/reviews/card-video');
+					}
+					?>
+				</div>
+<?php
 			} else {
 				// Если шаблон не передан (на всякий случай)
 				echo '<div class="col-lg-6">';

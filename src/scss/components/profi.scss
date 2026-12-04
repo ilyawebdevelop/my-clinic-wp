@@ -5,8 +5,39 @@
   border-radius: 160px 0 0 0;
   margin-bottom: 24px;
 
+  @media(max-width: 1199px) {
+    height: 570px;
+  }
+
+  @media(max-width: 991px) {
+    height: 490px;
+  }
+  @media(max-width: 575px){
+    height: 75vw;
+    border-radius: 100px 0 0 0;
+
+  }
+
   &W {
     flex: 0 0 40%;
+    padding-left: 40px;
+    padding-right: 40px;
+
+    @media(max-width: 1199px) {
+      padding-left: 30px;
+      padding-right: 30px;
+    }
+
+    @media(max-width: 991px) {
+      flex: 0 0 43%;
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+
+    @media(max-width: 767px) {
+      flex: 1;
+    }
+
     /* Жестко задаем 40% */
   }
 }
@@ -17,15 +48,27 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+
+  @media(max-width: 991px) {
+    flex: 0 0 25%;
+  }
+
+  @media(max-width: 767px) {
+    display: none;
+  }
 }
 
 .profiW {
   display: flex;
-  column-gap: 40px;
+  @media(max-width: 767px){
+    display: block;
+  }
 }
-.profiItem:not(:last-child){
+
+.profiItem:not(:last-child) {
   margin-bottom: 40px;
 }
+
 .profiItemCount {
   font-family: var(--second-family);
   font-weight: 400;
@@ -34,6 +77,15 @@
   text-transform: uppercase;
   color: #ebf0f4;
   margin-bottom: 25px;
+
+  @media(max-width: 1199px) {
+    font-size: 80px;
+  }
+  @media(max-width: 991px){
+    font-size: 73px;
+    line-height: 93%;
+    margin-bottom: 5px;
+  }
 }
 
 .profiItemTitle {
@@ -44,10 +96,42 @@
   text-transform: uppercase;
   color: #27384b;
   margin-bottom: 25px;
+
+  @media(max-width: 1400px) {
+    font-size: 28px;
+  }
+
+  @media(max-width: 1199px) {
+    margin-bottom: 20px;
+  }
+  @media(max-width: 991px){
+    font-size: 24px;
+    line-height: 110%;
+    margin-bottom: 7px;
+  }
 }
 
 .profiItemDescr {
   font-size: 18px;
   line-height: 133%;
   color: #697684;
+
+  @media(max-width: 1199px) {
+    font-size: 14px;
+  }
+}
+
+.profi {
+  overflow: hidden;
+  .comfortSlider {
+    display: none;
+
+    @media(max-width: 767px) {
+      display: block;
+      width: 100%;
+    }
+    .swiper-scrollbar {
+      margin-top: 30px;
+    }
+  }
 }
